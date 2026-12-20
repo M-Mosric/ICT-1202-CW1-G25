@@ -1,0 +1,15 @@
+ICT 1202 COURSEWORK ONE - DESIGN DECISION LOG
+Group: Day Group 25 (D-G25)
+Case: Case 5, Version E - Boda-boda Fare Calculator (Parcel Delivery)
+
+Decision 1: Data type for UGX amounts
+We chose: int (whole integers).
+We also considered: float and double.
+Why: All fares in Case 5 are whole Uganda Shillings with no decimals. Using int avoids rounding errors and matches the test-data sheet rules.
+
+Decision 2: Validating inputs one by one with early exit
+We chose: Checking each input immediately after reading it and ending with return 1 on invalid input.
+We also considered: Reading all three inputs first and validating everything at the end.
+Why: Stopping right away gives the user clear feedback naming the exact wrong input and guarantees no slip or total is printed for bad data.
+
+(Teammates: please add Decisions 3, 4, and 5 below for pseudocode, flowchart, and C coding choices.)
