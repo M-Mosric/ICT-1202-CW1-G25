@@ -1,0 +1,74 @@
+ICT 1202 COURSEWORK ONE - PROBLEM ANALYSIS & IPO TABLE
+Group: Day Group 25 (D-G25)
+Case: Case 5, Version E - Boda-boda Fare Calculator (Parcel Delivery)
+Client: The chairperson of a boda-boda stage
+Analyst: NSUBUGA John Jordan (VU-DIT-2607-4134-DAY)
+
+1. PROBLEM STATEMENT
+The boda-boda stage needs a C program that calculates parcel delivery fares
+in whole Uganda Shillings (UGX). The total fare is based on three inputs:
+  - the parcel's weight band (light, medium, or heavy),
+  - the destination zone (within town, nearby, or far), and
+  - an optional express delivery fee.
+If any input is invalid or out of range, the program must display a clear
+message naming the wrong input and stop without printing a slip or total.
+
+2. INPUTS (must be requested in this exact order)
+  1) Parcel weight (kg)    - whole number (int), valid range: 1 to 30 inclusive
+  2) Destination zone code - whole number (int), valid values:
+                             1 = within town
+                             2 = nearby
+                             3 = far
+  3) Express delivery      - whole number (int), valid values:
+                             1 = yes
+                             0 = no
+
+3. NAMED CONSTANTS (rates and limits)
+  MIN_WEIGHT      = 1     (kg)
+  MAX_LIGHT_KG    = 5     (kg)
+  MAX_MEDIUM_KG   = 15    (kg)
+  MAX_WEIGHT      = 30    (kg)
+
+  LIGHT_FEE       = 3000  (UGX, 1 to 5 kg)
+  MEDIUM_FEE      = 5000  (UGX, 6 to 15 kg)
+  HEAVY_FEE       = 8000  (UGX, 16 to 30 kg)
+
+  ZONE_TOWN_FEE   = 0     (UGX, zone 1)
+  ZONE_NEAR_FEE   = 2000  (UGX, zone 2)
+  ZONE_FAR_FEE    = 4000  (UGX, zone 3)
+
+  EXPRESS_FEE     = 2500  (UGX, when express = 1)
+
+4. BUSINESS RULES & ASSUMPTIONS
+  - All money is stored as whole UGX integers (int).
+  - Weight bands include both boundary values (5 kg is light; 6 kg is medium).
+  - Non-numeric or out-of-range inputs are rejected immediately.
+  - No slip or total is printed when input is rejected.
+  - No loops are needed (one parcel calculated per run).
+
+5. IPO TABLE
+INPUT:
+  - weight (int, 1 to 30)
+  - zone (int, 1, 2, or 3)
+  - express (int, 0 or 1)
+
+PROCESS:
+  - Show startup header (program name, client name, group D-G25)
+  - Read and validate weight (if invalid -> error message and stop)
+  - Read and validate zone (if invalid -> error message and stop)
+  - Read and validate express (if invalid -> error message and stop)
+  - Calculate weight_charge (else-if ladder): 1-5 -> 3000, 6-15 -> 5000, 16-30 -> 8000
+  - Calculate zone_charge (switch): 1 -> 0, 2 -> 2000, 3 -> 4000
+  - Calculate express_charge (if/else): 1 -> 2500, 0 -> 0
+  - total = weight_charge + zone_charge + express_charge
+
+OUTPUT:
+  - Valid input: aligned UGX slip showing weight charge, zone charge,
+    express fee, and total fare.
+  - Invalid input: clear rejection message naming the wrong input (no slip).
+
+6. BOUNDARY & INVALID TEST CASES
+  - Weight boundaries: 1 kg, 5 kg, 6 kg, 15 kg, 16 kg, 30 kg
+  - Invalid weight (Row 8): 31 kg -> Rejected (must be 1 to 30 kg)
+  - Invalid zone (Row 9): zone 4 -> Rejected (must be 1, 2, or 3)
+  - Personal test row (Row 4): weight 30, zone 3, express 0 -> Total UGX 12,000
