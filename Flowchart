@@ -1,0 +1,22 @@
+Name:AGENORWOT CHARITY BETTY, VU-DIT-2607-2760-DAY
+Role: Flowchart designer 
+
+1. START.
+2. INPUT: Weight(kg), Destination Zone, Express? (1,0).
+3. Decision: Is weight 1 to 30 AND Zone 1,2,or 3 AND Express 0 or 1?
+    NO -> print "invalid input", END.
+    YES -> Continue.    
+4. Process: Determine weight charge.
+    1-5kg = 3000 UGX.
+    6-15kg = 5000 UGX.
+    16-30kg = 800 UGX.
+5. Process: Determine zone charge.
+    zone 1 = 0 UGX.
+    zone 2 = 2000 UGX.
+    zone 2 = 4000 UGX.
+6. Decision: Express = 1?
+    YES -> Express fee = 2500 UGX.
+    NO -> Express fee= 0 UGX.
+7. Process: Total = weight charge + zone charge + Express Fee.
+8. OUTPUT: Receipt - weight, Zone, weight charge, zone charge, Express fee, Total (UGX).
+9. END.
