@@ -12,7 +12,18 @@ enum {
     FAR_ZONE = 3,
 
     STANDARD = 0,
-    EXPRESS = 1
+    EXPRESS = 1,
+
+    /* UGX parcel delivery fee constants */
+    LIGHT_FEE = 3000,
+    MEDIUM_FEE = 5000,
+    HEAVY_FEE = 8000,
+
+    TOWN_FEE = 0,
+    NEARBY_FEE = 2000,
+    FAR_FEE = 4000,
+
+    EXPRESS_FEE = 2500
 };
 
 /* Returns 1 when all inputs are valid, or 0 after an input error. */
