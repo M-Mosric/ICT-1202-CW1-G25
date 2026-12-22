@@ -12,4 +12,17 @@ We chose: Checking each input immediately after reading it and ending with retur
 We also considered: Reading all three inputs first and validating everything at the end.
 Why: Stopping right away gives the user clear feedback naming the exact wrong input and guarantees no slip or total is printed for bad data.
 
-(Teammates: please add Decisions 3, 4, and 5 below for pseudocode, flowchart, and C coding choices.)
+Decision 3: Input validation with fgets and strtol
+We chose: Reading each input line as text with fgets and converting with strtol inside src/input.c.
+We also considered: Reading numbers directly with scanf("%d", &var).
+Why: fgets + strtol cleanly rejects decimals (like 5.5), letters, trailing characters (like 5kg), and overly long lines without leaving junk in the input buffer.
+
+Decision 4: else-if ladder for weight bands vs. switch for destination zones
+We chose: An else-if ladder for weight bands (1-5, 6-15, 16-30 kg) and a switch statement with break and default for zone codes (1, 2, 3).
+We also considered: Using only if/else-if statements for everything.
+Why: else-if handles continuous numeric ranges clearly, while switch is cleaner and easier to read for fixed discrete codes.
+
+Decision 5: Named enum constants in a shared header (src/parcel.h)
+We chose: Storing all weight limits, zone codes, delivery flags, and UGX fee rates as named enum constants in src/parcel.h.
+We also considered: Typing numbers directly in src/main.c or using separate const variables in each file.
+Why: Keeping every rule in one header prevents magic numbers, makes fee changes easy, and ensures src/input.c and src/main.c always share the same limits.
