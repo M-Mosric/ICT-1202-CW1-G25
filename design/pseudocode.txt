@@ -1,0 +1,105 @@
+ICT 1202 COURSEWORK ONE - PSEUDOCODE
+Group: Day Group 25 (D-G25)
+Case: Case 5, Version E - Boda-boda Fare Calculator (Parcel Delivery)
+
+CONSTANTS:
+    MIN_WEIGHT        = 1
+    MAX_LIGHT_WEIGHT  = 5
+    MAX_MEDIUM_WEIGHT = 15
+    MAX_WEIGHT        = 30
+
+    TOWN_ZONE         = 1
+    NEARBY_ZONE       = 2
+    FAR_ZONE          = 3
+
+    STANDARD          = 0
+    EXPRESS           = 1
+
+    LIGHT_FEE         = 3000
+    MEDIUM_FEE        = 5000
+    HEAVY_FEE         = 8000
+
+    TOWN_FEE          = 0
+    NEARBY_FEE        = 2000
+    FAR_FEE           = 4000
+
+    EXPRESS_FEE       = 2500
+
+START
+    DISPLAY "Boda-boda Parcel Delivery Fare Calculator"
+    DISPLAY "Client: Chairperson of a Boda-boda Stage"
+    DISPLAY "Group: Day Group 25 (D-G25)"
+
+    CALL readParcelDetails(weight, zone, delivery)
+        1. PROMPT and INPUT weight (1 to 30, whole number)
+           IF weight is not a whole number OR weight < MIN_WEIGHT OR weight > MAX_WEIGHT THEN
+               DISPLAY "Parcel weight must be a whole number from 1 to 30 kg."
+               RETURN 0 (stop - no slip printed)
+           END IF
+
+        2. PROMPT and INPUT zone (1 = town, 2 = nearby, 3 = far)
+           IF zone is not a whole number OR zone < TOWN_ZONE OR zone > FAR_ZONE THEN
+               DISPLAY "Destination zone code must be 1, 2 or 3."
+               RETURN 0 (stop - no slip printed)
+           END IF
+
+        3. PROMPT and INPUT delivery (1 = yes, 0 = no)
+           IF delivery is not a whole number OR delivery < STANDARD OR delivery > EXPRESS THEN
+               DISPLAY "Express delivery code must be 1 or 0."
+               RETURN 0 (stop - no slip printed)
+           END IF
+
+        RETURN 1 (all inputs valid)
+
+    IF readParcelDetails returned 0 THEN
+        STOP (exit with error code 1; no slip printed)
+    END IF
+
+    // Determine weight charge and band label (else-if ladder for ranges)
+    IF weight <= MAX_LIGHT_WEIGHT THEN
+        weight_charge = LIGHT_FEE
+        band_label = "Light (1-5 kg)"
+    ELSE IF weight <= MAX_MEDIUM_WEIGHT THEN
+        weight_charge = MEDIUM_FEE
+        band_label = "Medium (6-15 kg)"
+    ELSE
+        weight_charge = HEAVY_FEE
+        band_label = "Heavy (16-30 kg)"
+    END IF
+
+    // Determine zone charge and zone label (switch for fixed codes)
+    SWITCH zone
+        CASE TOWN_ZONE:
+            zone_charge = TOWN_FEE
+            zone_label = "Within town"
+        CASE NEARBY_ZONE:
+            zone_charge = NEARBY_FEE
+            zone_label = "Nearby"
+        CASE FAR_ZONE:
+            zone_charge = FAR_FEE
+            zone_label = "Far"
+        DEFAULT:
+            DISPLAY "Invalid destination zone."
+            STOP
+    END SWITCH
+
+    // Determine express fee (if/else for binary option)
+    IF delivery == EXPRESS THEN
+        express_charge = EXPRESS_FEE
+        express_label = "Yes"
+    ELSE
+        express_charge = 0
+        express_label = "No"
+    END IF
+
+    total_fare = weight_charge + zone_charge + express_charge
+
+    DISPLAY aligned receipt slip with:
+        - Parcel weight (kg) and band_label
+        - Destination zone_label
+        - Express delivery (express_label)
+        - Weight charge (UGX)
+        - Zone charge (UGX)
+        - Express fee (UGX)
+        - TOTAL FARE (UGX)
+END
