@@ -1,0 +1,39 @@
+Name :TEBANDEKE HAMJAD
+Role:IPO table
+IPO TABLE
+
++----------------------+--------------------------------+-------------------------+
+| INPUT                | PROCESS                        | OUTPUT                  |
++----------------------+--------------------------------+-------------------------+
+|                      | Show startup header (program   | Startup header          |
+|                      | name, client name, group D-G25)|                         |
++----------------------+--------------------------------+-------------------------+
+| weight (int, 1-30)   | Read and validate weight;      | If invalid: rejection   |
+|                      | if invalid, stop               | naming weight (no slip) |
++----------------------+--------------------------------+-------------------------+
+| zone (int, 1, 2, 3)  | Read and validate zone;        | If invalid: rejection   |
+|                      | if invalid, stop               | naming zone (no slip)   |
++----------------------+--------------------------------+-------------------------+
+| express (int, 0, 1)  | Read and validate express;     | If invalid: rejection   |
+|                      | if invalid, stop               | naming express (no slip)|
++----------------------+--------------------------------+-------------------------+
+|                      | weight_charge (else-if ladder) | Weight charge (UGX)     |
+|                      |   1-5 kg   -> 3000             |                         |
+|                      |   6-15 kg  -> 5000             |                         |
+|                      |   16-30 kg -> 8000             |                         |
++----------------------+--------------------------------+-------------------------+
+|                      | zone_charge (switch)           | Zone charge (UGX)       |
+|                      |   1 -> 0                       |                         |
+|                      |   2 -> 2000                    |                         |
+|                      |   3 -> 4000                    |                         |
++----------------------+--------------------------------+-------------------------+
+|                      | express_charge (if/else)       | Express fee (UGX)       |
+|                      |   1 -> 2500                    |                         |
+|                      |   0 -> 0                       |                         |
++----------------------+--------------------------------+-------------------------+
+|                      | total = weight_charge +        | Total fare (UGX)        |
+|                      | zone_charge + express_charge   |                         |
++----------------------+--------------------------------+-------------------------+
+
+Note: For valid input, the charges and total are printed together
+as an aligned UGX slip.
