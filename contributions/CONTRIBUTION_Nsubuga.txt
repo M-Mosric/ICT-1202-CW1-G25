@@ -1,0 +1,23 @@
+Name: NSUBUGA John Jordan
+Registration Number: VU-DIT-2607-4134-DAY
+Group: Day Group 25 (D-G25)
+Role: Problem Analyst (also completed design, coding, testing, and documentation)
+
+What I produced:
+- Wrote Case 5 problem statement, named constants, boundary rules, and IPO table (design/problem_analysis.txt).
+- Wrote Case 5 pseudocode aligned with Okello Patrick's input validator (design/pseudocode.txt).
+- Integrated UGX fee constants in src/parcel.h and wrote fare calculation, validation handling, aligned receipt slip, and 2 extensions in src/main.c.
+- Completed all 5 decisions in DESIGN_DECISIONS.txt.
+- Compiled with GCC (-Wall -Wextra, 0 errors/warnings), verified Rows 0-9, and added screenshots including personal Row 4 (tests/row4_Nsubuga.png).
+- Created README.txt with compile/run instructions and extension list.
+
+Note: Okello Patrick (commit 22145e5) contributed src/parcel.h and src/input.c (input prompts and validation). I completed the remaining group technical files under my own GitHub account so the project compiles and passes all tests.
+
+Commit IDs:
+- 11dae07 Add Case 5 problem analysis, constants, and IPO table
+- 84249bf Start DESIGN_DECISIONS.txt with data type and validation decisions
+- b0971c0 Add Case 5 pseudocode matching input validation and fee rules
+- 5d7be2b Add fee constants, fare calculation, and aligned receipt slip
+- fbc0982 Add Case 5 test screenshots for rows 0-9 and personal row 4
+- 56b62df Complete all 5 design decisions in DESIGN_DECISIONS.txt
+- a88be6d Add README.txt with compile instructions and extensions
