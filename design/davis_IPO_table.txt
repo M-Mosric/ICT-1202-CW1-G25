@@ -1,0 +1,50 @@
+ NAME: SSEMBATYA DAVIS
+
+ROLE: IPO TABLE
+
+GROUP: G25
+
+PROJECT: BODA BODA FARE CALCULATOR – VERSION E
+
+IPO TABLE
+
++----------------------+------------------------------+--------------------------+
+| INPUT                | PROCESS                      | OUTPUT                   |
++----------------------+------------------------------+--------------------------+
+| Start location       | Read and validate location   | Pickup location          |
+| (text)               |                              |                          |
++----------------------+------------------------------+--------------------------+
+| Destination          | Read and validate destination| Destination location     |
+| (text)               |                              |                          |
++----------------------+------------------------------+--------------------------+
+| Distance             | Read and validate distance;  | Distance in kilometres   |
+| (float, > 0)         | reject invalid values        |                          |
++----------------------+------------------------------+--------------------------+
+| Rate per kilometre   | Read approved fare rate;     | Rate per kilometre       |
+| (UGX, > 0)           | validate rate                |                          |
++----------------------+------------------------------+--------------------------+
+| Distance and rate    | Calculate fare:              | Estimated fare (UGX)     |
+|                      | distance x rate              |                          |
++----------------------+------------------------------+--------------------------+
+| Payment amount       | Read and validate payment    | Amount paid (UGX)        |
+| (UGX, >= 0)          |                              |                          |
++----------------------+------------------------------+--------------------------+
+| Fare and payment     | Compare payment with fare;   | Balance due or change    |
+| amount               | calculate difference         | (UGX)                    |
++----------------------+------------------------------+--------------------------+
+| All valid inputs     | Generate and display fare    | Final fare summary       |
+|                      | summary                      |                          |
++----------------------+------------------------------+--------------------------+
+
+FARE FORMULA:
+
+Total Fare = Distance x Rate per Kilometre
+
+If Payment > Total Fare:
+Change = Payment - Total Fare
+
+If Payment < Total Fare:
+Balance Due = Total Fare - Payment
+
+If Payment = Total Fare:
+Payment Complete
