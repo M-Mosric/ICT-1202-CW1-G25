@@ -93,3 +93,54 @@ START
         SET weight_charge = HEAVY_FEE
         SET weight_band = "Heavy (16-30 kg)"
     END IF
+// 5. Calculate zone charge using SWITCH
+
+    SWITCH zone
+        CASE 1:
+            SET zone_charge = ZONE_TOWN_FEE
+            SET zone_name = "Within town"
+            BREAK
+
+        CASE 2:
+            SET zone_charge = ZONE_NEAR_FEE
+            SET zone_name = "Nearby"
+            BREAK
+
+        CASE 3:
+            SET zone_charge = ZONE_FAR_FEE
+            SET zone_name = "Far"
+            BREAK
+    END SWITCH
+
+    // 6. Calculate express delivery charge
+
+    IF express == 1 THEN
+        SET express_charge = EXPRESS_FEE
+        SET express_name = "Yes"
+    ELSE
+        SET express_charge = 0
+        SET express_name = "No"
+    END IF
+
+    // 7. Calculate Total Fare 
+
+     SET total= weight_charge + zone_charge + express_charge
+    //8. Display parcel delivery slip
+
+    OUTPUT "----------------------------------------"
+    OUTPUT "          PARCEL DELIVERY SLIP"
+    OUTPUT "----------------------------------------"
+    OUTPUT "Weight: ", weight, " kg"
+    OUTPUT "Weight band: ", weight_band
+    OUTPUT "Weight charge: UGX ", weight_charge
+    OUTPUT "Destination zone: ", zone_name
+    OUTPUT "Zone charge: UGX ", zone_charge
+    OUTPUT "Express delivery: ", express_name
+    OUTPUT "Express fee: UGX ", express_charge
+    OUTPUT "----------------------------------------"
+    OUTPUT "TOTAL FARE: UGX ", total
+    OUTPUT "----------------------------------------"
+
+    RETURN 0
+
+END
