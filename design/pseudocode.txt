@@ -1,0 +1,95 @@
+Group: Day Group 25 (D-G25)
+Case: Case 5, Version E – Boda-boda Fare Calculator (Parcel Delivery)
+Client: The chairperson of a boda-boda stage
+
+START
+
+   //Named constants
+   CONSTANT MIN_WEIGHT = 1
+   CONSTANT MAX_LIGHT_KG = 5
+   CONSTANT MAX_MEDIUM_KG = 15
+   CONSTANT MAX_WEIGHT = 30
+
+   CONSTANT LIGHT_FEE = 3000
+   CONSTANT MEDIUM_FEE = 5000
+   CONSTANT HEAVY_FEE = 8000
+
+   CONSTANT ZONE_TOWN_FEE = 0
+   CONSTANT ZONE_NEAR_FEE = 2000
+   CONSTANT ZONE_FAR_FEE = 4000
+
+   CONSTANT EXPRESS_FEE = 2500
+
+    // Declare variables
+   
+    DECLARE weight, zone ,express AS INTEGER
+    DECLARE weight_charge, zone_charge AS INTEGER
+    DECLARE express_charge, total AS INTEGER
+    DECLARE weight_band, zone_name AS STRING
+    DECLARE express_name AS STRING
+ 
+    //Display startup header
+    OUTPUT "BODA-BODA FARE CALCULATOR - PARCEL DELIVERY"
+    OUTPUT "Client: The chairperson of Boda-Boda stage"
+    OUTPUT "Group: Day Group 25 (D-G25)"
+
+    // 1. Read and validate parcel weight
+
+    OUTPUT "Enter parcel weight in kg (1 to 30):"
+    INPUT weight
+
+    IF weight input is not a valid whole number THEN
+        OUTPUT "Error: Parcel weight must be a whole number"
+        RETURN 1
+    END IF
+
+    IF weight < MIN_WEIGHT OR weight > MAX_WEIGHT THEN
+        OUTPUT "Error: Parcel weight must be 1 to 30 kg"
+        RETURN 1
+    END IF
+
+    // 2. Read and validate destination zone
+
+    OUTPUT "Enter destination zone code:"
+    OUTPUT "1 = Within town, 2 = Nearby, 3 = Far"
+    INPUT zone
+
+    IF zone input is not a valid whole number THEN
+        OUTPUT "Error: Destination zone must be 1, 2 or 3"
+        RETURN 1
+    END IF
+
+    IF zone < 1 OR zone > 3 THEN
+        OUTPUT "Error: Destination zone must be 1, 2 or 3"
+        RETURN 1
+    END IF
+
+    // 3. Read and validate express delivery
+
+    OUTPUT "Enter express delivery (1 = Yes, 0 = No):"
+    INPUT express
+
+    IF express input is not a valid whole number THEN
+        OUTPUT "Error: Express delivery must be a whole number"
+        RETURN 1
+    END IF
+
+    IF express < 0 OR express > 1 THEN
+        OUTPUT "Error: Express delivery must be 0 or 1"
+        RETURN 1
+    END IF
+
+    // 4. Calculate weight charge using an ELSE IF ladder
+
+    IF weight <= MAX_LIGHT_KG THEN
+        SET weight_charge = LIGHT_FEE
+        SET weight_band = "Light (1-5 kg)"
+
+    ELSE IF weight <= MAX_MEDIUM_KG THEN
+        SET weight_charge = MEDIUM_FEE
+        SET weight_band = "Medium (6-15 kg)"
+
+    ELSE
+        SET weight_charge = HEAVY_FEE
+        SET weight_band = "Heavy (16-30 kg)"
+    END IF
