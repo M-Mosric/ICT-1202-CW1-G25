@@ -40,16 +40,24 @@ The system displays:
 - Total estimated fare in Uganda Shillings (UGX).
 - Appropriate error messages for invalid inputs.
 
-4. IPO TABLE
+## 4. IPO TABLE
 
-INPUT              |     PROCESS                  |     OUTPUT
-Pickup location    |     Accept location          | Pickup displayed
-Destination        | Accept destination            | Destination displayed
-Distance (KM)      | Validate distance            | Validated distance
-Rate per KM        | Validate rate                | Validated rate
-Additional charges  | Add applicable charges      | Additional charges
-Distance and rate  | Multiply distance by rate    | Distance-based fare
-Calculated values  | Add all applicable charges    | Total fare (UGX)
+| **INPUT** | **PROCESS** | **OUTPUT** |
+|---|---|---|
+| Pickup location | Accept and store pickup location | Pickup location displayed |
+| Destination | Accept and store destination | Destination displayed |
+| Journey distance (KM) | Validate that distance is greater than zero | Validated journey distance |
+| Fare rate per kilometre (UGX) | Validate that fare rate is not negative | Validated fare rate |
+| Additional charges (UGX) | Validate and store additional charges | Validated additional charges |
+| Journey distance and fare rate | Multiply distance by fare rate | Distance-based fare |
+| Distance-based fare and additional charges | Add the applicable charges to the distance-based fare | Total estimated fare (UGX) |
+| Missing or invalid inputs | Check entries and display appropriate error messages | Error or validation message |
+
+**Fare Calculation Formula:**
+
+Total Fare = (Journey Distance × Rate per Kilometre) + Additional Charges
+
+
 
 5. VALIDATION
 
