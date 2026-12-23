@@ -25,17 +25,17 @@ message naming the wrong input and stop without printing a slip or total.
 
 3. NAMED CONSTANTS (rates and limits)
   MIN_WEIGHT      = 1     (kg)
-  MAX_LIGHT_KG    = 5     (kg)
-  MAX_MEDIUM_KG   = 15    (kg)
+  MAX_LIGHT_WEIGHT  = 5     (kg)
+  MAX_MEDIUM_WEIGHT   = 15    (kg)
   MAX_WEIGHT      = 30    (kg)
 
   LIGHT_FEE       = 3000  (UGX, 1 to 5 kg)
   MEDIUM_FEE      = 5000  (UGX, 6 to 15 kg)
   HEAVY_FEE       = 8000  (UGX, 16 to 30 kg)
 
-  ZONE_TOWN_FEE   = 0     (UGX, zone 1)
-  ZONE_NEAR_FEE   = 2000  (UGX, zone 2)
-  ZONE_FAR_FEE    = 4000  (UGX, zone 3)
+  TOWN_FEE   = 0     (UGX, zone 1)
+  NEARBY_FEE   = 2000  (UGX, zone 2)
+  FAR_FEE    = 4000  (UGX, zone 3)
 
   EXPRESS_FEE     = 2500  (UGX, when express = 1)
 
