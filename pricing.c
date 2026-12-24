@@ -1,5 +1,5 @@
-NAMIREMBE HARRIET- Contribution to Pricing Code
-    VU-DIT-2607-2578-DAY
+/*NAMIREMBE HARRIET- Contribution to Pricing Code
+    VU-DIT-2607-2578-DAY*/
 #include "parcel.h"
 
 enum {
