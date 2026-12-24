@@ -1,0 +1,16 @@
+CONTRIBUTION STATEMENT
+SSEMBATYA DAVIS. VU-BCS-2607-0604-DAY
+GitHub Username: Lordtown-star
+
+Project: Boda Boda Fare Calculator
+
+My Contributions:
+
+1. Created and documented the Input-Process-Output (IPO) design for the Boda Boda Fare Calculator.
+2. Identified the system inputs, processes and expected outputs.
+3. Developed and formatted the IPO table into three clear columns.
+4. Documented the fare calculation formula.
+5. Included input validation and error-handling requirements.
+6. Committed my work to the group's GitHub repository.
+
+Contributor: Lordtown-star
