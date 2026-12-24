@@ -142,5 +142,62 @@ START
     OUTPUT "----------------------------------------"
 
     RETURN 0
+// 5. calculate zone charge using
+SWITCH
+switch (zone) {
+case 1:
+Zone_change =
+ZONE_TOWN_FEE;
+strcpy(zone_name, "Within town")}
+
+break;
+case 2:
+zone_change =
+ZONE_NEAR_FEE;
+strcpy(zone_name,
+"Nearby");
+break;
+case 3:
+zone_charge = ZONE_FAR_FEE;
+strcpy(zone_name, "far");
+break;}
+//6. Calculate express delivery charge
+if(express == 1) {
+express_charge = EXPRESS_FEE;
+strcpy(express_name, "Yes");
+} else {
+express_charge = 0;
+strcpy(express_name, "No");
+}
+//7. Calculate Total Fare
+total = weight_charge + zone_charge + express_charge;
+//8. Display parcel delivery slip
+printf(-------------------------------------\n");
+printf("             PARCEL DELIVERY SLIP\n");
+printf("-----------------------------------"\n);
+Printf("Weight: %d kg\n", weight);
+printf("Weight band: %s\n", weight_band);
+printf("Weight charge; UGX %d\n", weight_charge);
+printf("Destination zone: %s\n",zone_name);
+printf("Zone charge: UGX %d\n",zone_charge);
+printf("Express delivery: %s\n",express_name);
+printf("Express fee; UGX %d\n",express_charge);
+printf("-----------------------------\n");
+//8. Display parcel delivery slip
+printf("-----------------------\n");
+printf("                PARCEL DELIVERY SLIP\n");
+printf("------------------------------\n");
+printf("Weight: %d kg\n", weight);
+printf("Weight band: %s\n", weight_band);
+printf("Weight charge: UGX %d\n", weight_charge);
+printf("Destination zone: %s\n", zone_name);
+printf("Zone charge: UGX %d\n",zone_charge);
+printf("Express delivery: %s\n",express-name);
+printf("Express fee: UGX %d\n",express_charge);
+printf("------------------------------------------\n");
+printf("TOTAL FARE : UGX %d\n",total);
+printf("-----------------------------\n");
+
+
 
 END
