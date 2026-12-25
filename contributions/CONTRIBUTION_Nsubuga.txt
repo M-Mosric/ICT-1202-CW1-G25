@@ -1,0 +1,21 @@
+Name: NSUBUGA John Jordan
+Registration Number: VU-DIT-2607-4134-DAY
+Group: Day Group 25 (D-G25)
+Role: Problem Analyst (Analyst 1)
+
+What I produced:
+- Wrote the Case 5 problem statement, client summary, exact input order,
+  named constants, business rules, and boundary/invalid test summary
+  in design/problem_analysis.txt.
+- Aligned the 5 constant names in design/problem_analysis.txt to match
+  src/parcel.h (MAX_LIGHT_WEIGHT, MAX_MEDIUM_WEIGHT, TOWN_FEE, NEARBY_FEE,
+  FAR_FEE).
+- Started DESIGN_DECISIONS.txt with Decisions 1 and 2 (using int for whole
+  UGX amounts, and early-exit input validation) and refined formatting.
+- Verified and screenshotted personal test Row 4 (tests/row4_Nsubuga.png).
+
+Commit IDs:
+- 11dae07 Add Case 5 problem analysis, constants, and IPO table
+- 84249bf Start DESIGN_DECISIONS.txt with data type and validation decisions
+- 990d461 Align named constants in problem_analysis.txt with src/parcel.h
+- e6f31ae Refine formatting in DESIGN_DECISIONS.txt
