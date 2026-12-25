@@ -12,4 +12,17 @@ We chose: Checking each input immediately after reading it and ending with retur
 We also considered: Reading all three inputs first and validating everything at the end.
 Why: Stopping right away gives the user clear feedback naming the exact wrong input and guarantees no slip or total is printed for bad data.
 
-(Teammates: please add Decisions 3, 4, and 5 below for pseudocode, flowchart, and C coding choices.)
+Decision 3: Input validation with fgets and strtol
+We chose: Reading each input line as text with fgets and converting with strtol inside src/input.c.
+We also considered: Reading numbers directly with scanf("%d", &var).
+Why: fgets + strtol cleanly rejects decimals (like 5.5), letters, trailing characters (like 5kg), and overly long lines without leaving junk in the input buffer.
+
+Decision 4: Splitting code into separate modules (src/parcel.h, input.c, pricing.c, delivery_calculator.c)
+We chose: Separating input validation, fare calculations, and main program flow into dedicated C files sharing src/parcel.h.
+We also considered: Putting the entire program in one single C file.
+Why: Modular files make it easier for multiple team members to work in parallel, compile cleanly, and debug individual parts without overwriting each other.
+
+Decision 5: Shared named constants in src/parcel.h
+We chose: Storing all weight limits, zone codes, and delivery flags as named enum constants in src/parcel.h.
+We also considered: Typing numbers directly inside conditions and formulas.
+Why: Shared named constants eliminate magic numbers and keep src/input.c, src/pricing.c, and src/delivery_calculator.c consistent.
