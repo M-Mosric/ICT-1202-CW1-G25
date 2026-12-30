@@ -1,0 +1,13 @@
+Name : ABDINASIR HIRSI AWALE
+Registration number : VU-BBC-2607-4673-DAY
+GROUP: Day group 25 (G25)
+Case: case 5 version E 
+Role: Tester- compilation, verification and documentation 
+
+what I produced :
+- I compiled and tested the Boda-Boda fare calculator in Code::Blocks using my assigned personal test case (Row 3: weight 16kg ,zone 1.express 1 and verified that the output slip matched the expected total fare (UGX 10,500)
+- I  captured and uploaded my personal test screenshot to tests/row3_Awale.png.
+-I documented my individual contribution in contributions/CONTRIBUTION_Awale.txt. 
+
+My main commits :
+d4a9eb1 Add personal test screenshot row3_Awale.png
