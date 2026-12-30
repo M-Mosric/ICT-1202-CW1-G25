@@ -1,0 +1,13 @@
+Name: Babirye Joan
+Reg. number: VU-BBC-2607-5560-DAY
+Role: Tester and documenter
+
+What I produced:
+- Documented the fare rules, validation rules and testing summary in README.
+- Added the row0 test screenshot after testing.
+- Added group members' table with roles to the README.
+
+Main commits (Commit IDs):
+2197ab1 docs: add fare rules, validation and testing summary to README
+257e2e2 Add row0 test screenshot - Babirye
+4599af5 Add group members table with roles to the README
