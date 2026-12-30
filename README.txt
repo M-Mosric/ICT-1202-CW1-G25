@@ -6,6 +6,20 @@ ICT 1202 Coursework One - Case 5, Version E
 Program: Boda-boda Parcel Delivery Fare Calculator
 Client: The chairperson of a boda-boda stage
 Group: Day Group 25 (D-G25)
+#Group Members:
+No. | Name | Reg.number | Role
+1. | MUWANGUZI MOSES KAYIWA | VU-BSF-2607-1842-DAY | Group Leader, Tester and Documenter
+2. | BABIRYE JOAN | VU-BBC-2607-5560-DAY | Tester and Documenter
+3. | NSUBUGA JOHN JORDAN | VU-DIT-2607-4134-DAY | Problem Analyst
+4. | NAMIREMBE HARRIET | VU-DIT-2607-2578-DAY | Coder
+5. | AGENORWOT CHARITY BETTY | VU-DIT-2607-2760-DAY | Flowchart Designer
+6. | SSEMBATYA DAVIS | VU-BCS-2607-0604-DAY | IPO Table
+7. | TEBANDEKE HAMJAD | VU-BCD-2607-0944-DAY | IPO Table
+8. | ABDINASIR HIRSI AWALE | VU-BBC-2607-4673-DAY | Tester and Documenter
+9. | OLOBO JOSHUA DAVIS | VU-BBC-2607-5161-DAY | Pseudocode
+10. | AKANKUNDA RONALD REAGAN | VU-BBC-2607-2660-DAY | Pseudocode
+11. | OKELLO PATRICK | VU-BCD-2611-2077-DAY | Coder
+12. | BYAMUKAMA ROBERT | VU-DIT-2607-5030-DAY | Coder
 
  How to compile and run:
   gcc -Wall -Wextra src/input.c src/pricing.c src/delivery_calculator.c -o cw1_g25
@@ -25,7 +39,7 @@ Group: Day Group 25 (D-G25)
   1. Parcel weight in kg, whole number 1 to 30
   2. Destination zone code, 1, 2 or 3
   3. Express delivery, 1 for Yes or 0 for No
-Invalid or out-of-range input is rejected with a clear error message naming the wrong input. No slip or total is printed.
+Invalid or out-of-range input is rejected with a clear error message naming the wrong input.
 
  Testing:
 Official test screenshots Row0 to Row9 are in the tests/ folder.
