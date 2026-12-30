@@ -31,7 +31,7 @@ Invalid or out-of-range input is rejected with a clear error message naming the 
 Official test screenshots Row0 to Row9 are in the tests/ folder.
 Row8 is invalid weight and Row9 is invalid zone, both correctly rejected.
   
-# Submission structure:
+ Submission structure:
   - src/            C source files and shared header (parcel.h, input.c, pricing.c, delivery_calculator.c)
   - design/         Problem analysis, IPO tables, pseudocode, and flowchart
   - tests/          Official test screenshots (row0.png - row9.png) and personal row screenshots
