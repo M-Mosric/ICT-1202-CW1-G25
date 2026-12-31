@@ -1,0 +1,43 @@
+Name: NAMIREMBE HARRIET
+
+REG. NO.: VU-DIT-2607-2589-DAY
+
+MY ROLE: PRICING CODE DEVELOPER
+
+I contributed to the pricing section of the Boda Boda Calculator project.
+
+What I added:
+
+Developed "pricing.c" to handle the calculation of delivery charges.
+
+Implemented the following pricing functions:
+
+1. Weight Charge:
+   
+   - Light parcels: 3000 UGX
+   - Medium parcels: 5000 UGX
+   - Heavy parcels: 8000 UGX
+
+2. Zone Charge:
+   
+   - Town zone: 0 UGX
+   - Nearby zone: 2000 UGX
+   - Far zone: 4000 UGX
+
+3. Express Delivery Fee:
+   
+   - Express delivery: 2500 UGX
+   - Standard delivery: 0 UGX
+
+4. Total Pricing:
+   Combined the weight charge, zone charge and express delivery fee to calculate the total delivery cost.
+
+MY CONTRIBUTION:
+
+- Created and worked on the pricing.c file.
+- Used separate functions to calculate the different delivery charges.
+- Worked with the project's shared header file, parcel.h.
+- Tested the pricing calculations to ensure the correct charges were applied.
+
+My main commits:
+[Add your pricing.c commit ID here]
