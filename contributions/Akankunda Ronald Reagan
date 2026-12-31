@@ -1,0 +1,19 @@
+CONTRIBUTION STATEMENT
+
+Name: AKANKUNDA RONALD REAGAN
+Registration Number: VU-BBC-2607-2660-DAY
+Group: Day Group 25 (D-G25)
+Case: Case 5, Version E – Boda-boda Fare Calculator (Parcel Delivery)
+
+Role: Pseudocode Developer
+
+What I produced:
+I wrote the complete pseudocode for the Boda-boda Fare Calculator system. I designed the named constants for weight bands, zone fees, and express delivery fee. I also wrote the input validation logic for parcel weight (1 to 30 kg), destination zone (1 to 3), and express delivery (0 or 1). I implemented the ELSE IF ladder for weight charge calculation and the SWITCH statement for zone charge calculation, and designed the final parcel delivery slip output.
+
+Main commits:
+- Add pseudocode for Boda-boda Fare Calculator
+- Add named constants for weight, zone and express fees
+- Add input validation for weight, zone and express delivery
+- Add weight charge calculation using ELSE IF ladder
+- Add zone charge calculation using SWITCH statement
+- Add parcel delivery slip output format
