@@ -1,0 +1,18 @@
+Name: NAMIREMBE HARRIET
+REG. NO.: VU-DIT-2607-2578-DAY
+MY ROLE: PRICING CODE DEVELOPER
+
+My Contribution:
+I contributed to the D-G25 Boda Boda Calculator project by developing the pricing section in "pricing.c"
+What I worked on:
+
+- Implemented parcel weight charges (3,000, 5,000 and 8,000 UGX).
+- Implemented delivery zone charges (0, 2,000 and 4,000 UGX).
+- Added express delivery fees of 2,500 UGX.
+- Created separate functions to calculate the different charges.
+- Used "parcel.h" to connect my pricing code with the project.
+
+GitHub Commit ID:
+- "053bab1" – Added pricing functionality.
+
+File: "src/pricing.c"
