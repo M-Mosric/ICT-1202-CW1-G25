@@ -5,6 +5,7 @@ Role: Tester and documenter
 What I produced:
 - Documented the fare rules, validation rules and testing summary in README.
 - Added the row0 test screenshot after testing.
+- Tested all the rows(0-9)
 - Added group members' table with roles to the README.
 
 Main commits (Commit IDs):
