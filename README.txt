@@ -1,6 +1,7 @@
 Repository: https://github.com/M-Mosric/ICT-1202-CW1-G25
 Final tag: cw1-final
-Commit ID: <M-Mosric: paste 40-char ID from git rev-parse cw1-final here>
+Commit ID: 2cf272e84c554fe5acfbbc3c421774235d19a9ce
+
 
 ICT 1202 Coursework One - Case 5, Version E
 Program: Boda-boda Parcel Delivery Fare Calculator
